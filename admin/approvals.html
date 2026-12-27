@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account Approvals · AMU FCSE Alumni</title>
+  <link rel="icon" href="../images/amu-logo.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/forms.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-page="approvals">
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <div class="topbar">
+        <button class="menu-btn" id="sideToggle" aria-label="Menu"></button>
+        <h1>Account Approvals</h1>
+        <div class="user" id="userBox"></div>
+      </div>
+
+      <div class="view-bar">
+        <div class="segment">
+          <button type="button" class="on" data-state="pending">Pending</button>
+          <button type="button" data-state="approved">Approved</button>
+          <button type="button" data-state="rejected">Rejected</button>
+        </div>
+        <p class="muted" id="count" aria-live="polite"></p>
+      </div>
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Applicant</th><th>Student ID</th><th>Registered on</th><th>Department</th><th>Year</th><th>Actions</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <dialog id="viewBox">
+        <div id="detail"></div>
+        <div class="form-actions"><button type="button" class="btn btn-light" id="closeView">Close</button></div>
+      </dialog>
+      <dialog id="rejectBox">
+        <h2 id="rejectTitle">Reject registration</h2>
+        <form id="rejectForm" novalidate>
+          <label for="reason">Reason (the applicant sees this when trying to sign in)</label>
+          <textarea id="reason" required></textarea>
+          <div class="form-actions"><button class="btn btn-red" type="submit">Reject</button><button class="btn btn-light" type="button" id="cancelReject">Cancel</button></div>
+        </form>
+      </dialog>
+    </main>
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

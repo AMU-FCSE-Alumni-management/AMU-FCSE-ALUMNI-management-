@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AMU FCSE Alumni Network</title>
+  <link rel="icon" href="images/amu-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body data-page="home">
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="images/amu-logo.png" alt="Arba Minch University logo">
+        <span>AMU FCSE Alumni<small>Arba Minch University</small></span>
+      </a>
+      <button class="menu-btn" id="navToggle" aria-label="Menu" data-icon="menu"></button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#events">Events</a>
+        <a class="btn btn-light btn-sm" href="login.html">Login</a>
+        <a class="btn btn-sm" href="register.html">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="pitch">
+        <h1>You graduated.<br>Stay connected.</h1>
+        <p>The home of Arba Minch University computing and software engineering alumni.</p>
+
+        <div class="finder">
+          <h2>Find your classmates</h2>
+          <div class="finder-row">
+            <div><label for="findDept">Department</label><select id="findDept"><option value="">All departments</option></select></div>
+            <div><label for="findYear">Graduation year</label><select id="findYear"><option value="">All years</option></select></div>
+          </div>
+          <p class="found"><strong id="findCount">0</strong> <span id="findLabel">alumni registered</span></p>
+          <p class="hint">The alumni directory is private. You need to sign in with an approved account to see names and profiles.</p>
+          <div class="finder-actions">
+            <a class="btn" href="login.html">Sign in to see them</a>
+            <a class="btn btn-light" href="register.html">Join the network</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img class="land" src="images/landscape.svg" alt="">
+    <img class="grads" src="images/graduates.svg" alt="Three FCSE graduates celebrating">
+    <i class="sun"></i>
+  </section>
+
+  <div class="stats-band">
+    <div class="container stats">
+      <div><strong id="statAlumni">0</strong>Registered alumni</div>
+      <div><strong id="statDepartments">0</strong>Programs</div>
+      <div><strong id="statEvents">0</strong>Events</div>
+      <div><strong id="statNews">0</strong>Announcements</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="block container" id="about">
+      <h2 class="title">How it works</h2>
+      <p class="lead">Three steps from graduation day to your network.</p>
+      <ol class="how">
+        <li>
+          <div class="pic" aria-hidden="true">
+            <div class="mock"><i class="line w40"></i><i class="field"></i><i class="line w30"></i><i class="field"></i><i class="button">Create account</i></div>
+          </div>
+          <h3>Register</h3>
+          <p class="muted">Enter your student ID, program and graduation year.</p>
+        </li>
+        <li>
+          <div class="pic" aria-hidden="true">
+            <div class="mock center"><i class="tick">✓</i><b>Account approved</b><small>Checked by the administrator</small></div>
+          </div>
+          <h3>Get approved</h3>
+          <p class="muted">The faculty confirms that you are one of its graduates.</p>
+        </li>
+        <li>
+          <div class="pic" aria-hidden="true">
+            <div class="mock people-mock">
+              <span><i>AT</i><em><b>Abel Tesfaye</b><small>Junior Developer</small></em></span>
+              <span><i>SM</i><em><b>Sara Mohammed</b><small>QA Engineer</small></em></span>
+              <span><i>DA</i><em><b>Dawit Alemu</b><small>Web Designer</small></em></span>
+            </div>
+          </div>
+          <h3>Reconnect</h3>
+          <p class="muted">Find classmates, update your profile and join events.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block container">
+      <h2 class="title">About the system</h2>
+      <p class="lead">One place where the faculty and its graduates keep in touch.</p>
+      <div class="grid benefits">
+        <article class="card"><h3>For graduates</h3><p class="muted">Keep your profile current, find classmates, read faculty news and register for events.</p></article>
+        <article class="card"><h3>For the faculty</h3><p class="muted">Know where graduates work and plan better support for current students.</p></article>
+        <article class="card"><h3>Private by choice</h3><p class="muted">Your email and phone stay hidden from other alumni unless you decide to show them.</p></article>
+      </div>
+    </section>
+
+    <section class="block container">
+      <h2 class="title">Come back to Arba Minch</h2>
+      <p class="lead">The lakes, the park and the green hills around your university.</p>
+      <div class="gallery">
+        <figure class="big">
+          <img src="images/photos/lake.jpg" alt="Pelicans on the water at Arba Minch" loading="lazy">
+          <figcaption><b>The lakes of Arba Minch</b><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Arba_Minch,_Ethiopia_(13891831063).jpg">Rod Waddington</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> (cropped)</small></figcaption>
+        </figure>
+        <figure class="">
+          <img src="images/photos/zebras.jpg" alt="Zebras running in Nechisar National Park" loading="lazy">
+          <figcaption><b>Nechisar National Park</b><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Nechisar_(6900384603).jpg">Petr Meissner</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> (cropped)</small></figcaption>
+        </figure>
+        <figure class="">
+          <img src="images/photos/mountain.jpg" alt="A green mountain in Nechisar National Park" loading="lazy">
+          <figcaption><b>Mountains of the Rift Valley</b><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Nechisar_National_Park_01.jpg">Bernard Gagnon</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> (cropped)</small></figcaption>
+        </figure>
+        <figure class="wide">
+          <img src="images/photos/river.jpg" alt="A river running through forest at Arba Minch" loading="lazy">
+          <figcaption><b>The town of forty springs</b><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Arba_Minch,_Ethiopia_(12563180364).jpg">Rod Waddington</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> (cropped)</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" id="events">
+      <div class="block container">
+        <h2 class="title">Upcoming events</h2>
+        <p class="lead">Come back to campus and meet again.</p>
+        <div class="grid" id="homeEvents"></div>
+      </div>
+    </section>
+
+    <section class="block container" id="announcements">
+      <h2 class="title">Faculty announcements</h2>
+      <p class="lead">What is new at the faculty.</p>
+      <div class="grid" id="homeNews"></div>
+    </section>
+
+    <section class="join">
+      <div class="container">
+        <img src="images/amu-logo.png" alt="">
+        <div>
+          <h2>Your classmates are looking for you.</h2>
+          <p>Registration is free for every FCSE graduate.</p>
+        </div>
+        <a class="btn" href="register.html">Register now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container foot">
+      <div><b>AMU FCSE Alumni</b><p>Faculty of Computing &amp; Software Engineering, Arba Minch University.</p></div>
+      <div><b>Faculty contact</b><p>Main Campus, Arba Minch, Ethiopia<br>Email: fcse.alumni@example.com (sample)<br>Phone: +251 46 000 0000 (sample)</p></div>
+      <div><b>Quick links</b><p><a href="#about">About</a><br><a href="login.html">Login</a><br><a href="register.html">Register</a></p></div>
+    </div>
+    <div class="container copy">© 2026 Arba Minch University · Faculty of Computing &amp; Software Engineering · Frontend by Metsinanat Tilahun</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login · AMU FCSE Alumni</title>
+  <link rel="icon" href="images/amu-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+  <div class="auth-page">
+    <aside class="auth-side">
+      <a class="brand" href="index.html"><img src="images/amu-logo.png" alt="Arba Minch University logo"><span>AMU FCSE Alumni<small>Arba Minch University</small></span></a>
+      <div><h2>Alumni portal</h2><p>Sign in to manage your profile, find fellow graduates and register for events.</p></div>
+      <div class="scene" aria-hidden="true">
+        <i class="sun"></i>
+        <img class="land" src="images/landscape.svg" alt="">
+        <img class="grads" src="images/graduates.svg" alt="">
+      </div>
+    </aside>
+
+    <main class="auth-main">
+      <div class="auth-box">
+        <a href="index.html">← Back to home</a>
+        <h1>Welcome back</h1>
+        <p class="muted">Enter your account details.</p>
+
+        <form id="loginForm" class="stack" novalidate>
+          <div>
+            <label for="email">Email address</label>
+            <input type="email" id="email" required autocomplete="username" placeholder="you@example.com">
+          </div>
+          <div>
+            <label for="password">Password</label>
+            <div class="password-box">
+              <input type="password" id="password" required autocomplete="current-password">
+              <button type="button" data-toggle="password">Show</button>
+            </div>
+          </div>
+          <p class="forgot"><a href="forgot.html">Forgot password?</a></p>
+          <p class="error-text" id="loginError" role="alert"></p>
+          <button class="btn" type="submit">Login</button>
+          <p>No account yet? <a href="register.html">Register here</a></p>
+        </form>
+
+        <div class="demo-box">
+          <b>Demo accounts</b> (click to sign in)
+          <div class="demo-row">
+            <button type="button" class="btn btn-light btn-sm" data-demo="alumni">Alumni</button>
+            <button type="button" class="btn btn-light btn-sm" data-demo="admin">Administrator</button>
+            <button type="button" class="btn btn-light btn-sm" data-demo="faculty">Faculty rep</button>
+          </div>
+          <button type="button" class="link-btn" id="resetData">Reset sample data</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Profile · AMU FCSE Alumni</title>
+  <link rel="icon" href="../images/amu-logo.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/forms.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-page="profile">
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <div class="topbar">
+        <button class="menu-btn" id="sideToggle" aria-label="Menu"></button>
+        <h1>My Profile</h1>
+        <div class="user" id="userBox"></div>
+      </div>
+
+      <div class="stacked">
+        <section class="card profile-head">
+          <span class="avatar big" id="bigAvatar"></span>
+          <div class="grow"><h2 id="headName"></h2><p class="muted" id="headInfo"></p>
+            <div class="progress"><i id="completeBar"></i></div><small class="muted" id="completeText"></small></div>
+        </section>
+
+        <form id="profileForm" class="stacked" novalidate>
+          <section class="card">
+            <h2>Personal details</h2>
+            <div class="form-grid">
+              <div class="full"><label for="photo">Profile picture (optional)</label><input type="file" id="photo" accept="image/*">
+                <button type="button" class="link-btn" id="removePhoto">Remove picture</button></div>
+              <div><label for="name">Full name</label><input id="name" required></div>
+              <div><label for="studentId">Student ID</label><input id="studentId" readonly></div>
+              <div><label for="email">Email</label><input type="email" id="email" required></div>
+              <div><label for="phone">Phone</label><input type="tel" id="phone" required></div>
+              <div><label for="city">City</label><input id="city"></div>
+              <div><label for="country">Country</label><input id="country"></div>
+              <div class="full"><label for="bio">Short professional biography (optional)</label><textarea id="bio" maxlength="300"></textarea></div>
+            </div>
+          </section>
+          <section class="card">
+            <h2>Academic details</h2>
+            <div class="form-grid">
+              <div><label for="department">Department / Program</label><select id="department"></select></div>
+              <div><label for="year">Graduation year</label><input type="number" id="year" required min="1990" max="2030"></div>
+            </div>
+          </section>
+          <section class="card">
+            <h2>Professional details</h2>
+            <div class="form-grid">
+              <div><label for="status">Employment status</label><select id="status"></select></div>
+              <div><label for="job">Job title</label><input id="job"></div>
+              <div class="full"><label for="company">Company / Organization</label><input id="company"></div>
+              <div><label for="linkedin">LinkedIn (optional)</label><input type="url" id="linkedin" placeholder="https://linkedin.com/in/..."></div>
+              <div><label for="website">Portfolio / website (optional)</label><input type="url" id="website" placeholder="https://..."></div>
+            </div>
+          </section>
+          <section class="card">
+            <h2>Privacy</h2>
+            <label class="check"><input type="checkbox" id="showContact"> Show my email and phone to other alumni</label>
+            <p class="hint">When this is off, your email and phone are hidden from other alumni. Your name, program, job, city, biography and links are visible to approved alumni. The faculty administrator can always see your record.</p>
+            <div class="form-actions"><button class="btn" type="submit">Save changes</button><button class="btn btn-light" type="button" id="cancelChanges">Cancel changes</button></div>
+          </section>
+        </form>
+
+        <section class="card" id="account">
+          <h2>My account — change password</h2>
+          <form id="passwordForm" novalidate>
+            <div class="form-grid">
+              <div><label for="oldPassword">Current password</label><input type="password" id="oldPassword" required autocomplete="current-password"></div>
+              <div><label for="newPassword">New password (8+ characters)</label><input type="password" id="newPassword" required minlength="8" autocomplete="new-password"></div>
+            </div>
+            <div class="form-actions"><button class="btn btn-light" type="submit">Change password</button></div>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/alumni.js"></script>
+</body>
+</html>
