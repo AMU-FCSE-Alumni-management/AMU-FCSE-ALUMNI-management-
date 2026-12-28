@@ -1,0 +1,65 @@
+/* forms.css - inputs, login and register pages */
+label { display: block; font-weight: 600; font-size: .93rem; margin-bottom: 4px; }
+input, select, textarea { width: 100%; padding: 9px 12px; border: 1px solid #bfc2cd; border-radius: var(--radius); font: inherit; background: #fff; color: var(--text); }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--brand); outline-offset: 1px; border-color: var(--brand); }
+input[readonly] { background: var(--bg); color: var(--muted); }
+input.invalid, select.invalid, textarea.invalid { border-color: var(--danger); background: #fdf6f6; }
+textarea { min-height: 110px; resize: vertical; }
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.full { grid-column: 1 / -1; }
+.form-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+.error-text { color: var(--danger); font-size: .93rem; min-height: 1.5em; margin: 6px 0; }
+
+.password-box { position: relative; }
+.password-box input { padding-right: 66px; }
+.password-box button { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); border: none; background: none; color: var(--brand); font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer; }
+
+/* Login / register layout: scene on the left, form card on the right */
+.auth-page { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); background: #f6f8ff; }
+.auth-side { position: sticky; top: 0; height: 100vh; overflow: hidden; isolation: isolate; padding: 32px clamp(20px, 3.4vw, 48px); background: linear-gradient(#dde4f9, #f1f4fe); }
+.auth-side h2 { font-size: clamp(1.9rem, 3.2vw, 2.8rem); margin: clamp(22px, 5vh, 56px) 0 10px; max-width: 460px; }
+.auth-side p { color: #3d4468; font-size: 1.08rem; max-width: 400px; }
+.scene { position: absolute; z-index: -1; inset: 0; }
+.scene .land { position: absolute; left: 0; bottom: 0; width: 100%; height: 26%; object-fit: cover; object-position: bottom; }
+.scene .grads { position: absolute; left: 50%; bottom: 1%; transform: translateX(-50%); width: min(88%, 62vh, 560px); }
+.scene .sun { position: absolute; left: 50%; bottom: 14%; transform: translateX(-50%); width: min(70%, 46vh); aspect-ratio: 1; border-radius: 50%; background: #fff; box-shadow: 0 0 0 30px rgba(255, 255, 255, .45), 0 0 0 66px rgba(255, 255, 255, .25); }
+
+.auth-main { display: flex; align-items: center; justify-content: center; padding: 36px 20px; }
+.auth-box { width: min(540px, 100%); background: #fff; border-radius: 16px; padding: clamp(20px, 3.4vw, 40px); box-shadow: 0 30px 60px -30px rgba(14, 26, 88, .35); }
+.auth-box h1 { font-size: 2rem; margin: 16px 0 2px; }
+.auth-box form { margin-top: 22px; }
+.auth-box .stack > * { margin-bottom: 14px; }
+.auth-box input, .auth-box select { padding: 11px 14px; border-radius: 9px; background: #fbfcff; }
+.auth-box .btn { border-radius: 9px; }
+.auth-box .btn[type="submit"] { width: 100%; padding: 13px; font-size: 1.05rem; }
+.demo-box { margin-top: 24px; border-top: 1px dashed var(--line); padding-top: 16px; font-size: .93rem; color: var(--muted); text-align: center; }
+.demo-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+.demo-row .btn { padding: 8px 6px; }
+
+@media (max-width: 900px) {
+  .auth-page { display: block; }
+  .auth-side { position: relative; height: 330px; padding: 18px 20px; }
+  .auth-side h2 { font-size: 1.5rem; margin: 18px 0 0; max-width: 42%; }
+  .auth-side p { display: none; }
+  .scene .land { height: 90px; }
+  .scene .grads { left: auto; right: 0; bottom: 4px; transform: none; width: min(62%, 300px); }
+  .scene .sun { left: auto; right: 8%; bottom: 40px; transform: none; width: 180px; }
+  .auth-main { padding: 0 12px 32px; margin-top: -26px; position: relative; }
+}
+@media (max-width: 560px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .demo-row { grid-template-columns: 1fr; }
+  .auth-side { height: 280px; }
+}
+@media (max-width: 600px) {
+  input, select, textarea { font-size: 16px; }
+}
+.link-btn { margin-top: 12px; border: none; background: none; color: var(--muted); font: inherit; font-size: .88rem; text-decoration: underline; cursor: pointer; }
+.hint { display: block; color: var(--muted); font-size: .86rem; margin-top: 4px; }
+.notice { margin-top: 16px; padding: 12px 14px; border-radius: 9px; background: var(--brand-tint); font-size: .9rem; }
+.forgot { text-align: right; font-size: .92rem; }
+.strength { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 8px; }
+.strength i { height: 5px; border-radius: 3px; background: var(--line); }
+.strength[data-score="1"] i:nth-child(-n+1) { background: var(--danger); }
+.strength[data-score="2"] i:nth-child(-n+2), .strength[data-score="3"] i:nth-child(-n+3), .strength[data-score="4"] i { background: var(--brand); }

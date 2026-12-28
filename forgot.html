@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forgot password · AMU FCSE Alumni</title>
+  <link rel="icon" href="images/amu-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+  <div class="auth-page">
+    <aside class="auth-side">
+      <a class="brand" href="index.html"><img src="images/amu-logo.png" alt="Arba Minch University logo"><span>AMU FCSE Alumni<small>Arba Minch University</small></span></a>
+      <div><h2>Alumni portal</h2><p>Sign in to manage your profile, find fellow graduates and register for events.</p></div>
+      <div class="scene" aria-hidden="true">
+        <i class="sun"></i>
+        <img class="land" src="images/landscape.svg" alt="">
+        <img class="grads" src="images/graduates.svg" alt="">
+      </div>
+    </aside>
+
+    <main class="auth-main">
+      <div class="auth-box">
+        <a href="index.html">← Back to home</a>
+        <h1>Forgot password</h1>
+        <p class="muted">Enter the email of your account.</p>
+
+        <form id="forgotForm" class="stack" novalidate>
+          <div><label for="email">Email address</label><input type="email" id="email" required autocomplete="username" placeholder="you@example.com"></div>
+          <p class="error-text" id="forgotError" role="alert"></p>
+          <button class="btn" type="submit">Send reset link</button>
+          <p><a href="login.html">Back to login</a></p>
+        </form>
+        <div id="forgotDone" class="card hidden" style="margin-top:20px">
+          <span class="badge">Demo</span>
+          <h3>Check your email</h3>
+          <p class="muted">If an account exists for that address, reset instructions will be sent. In this demo no email is really sent; the backend will do that.</p>
+          <div class="form-actions"><a class="btn" href="login.html">Back to login</a></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice">
+  <style>
+    .wave { animation: drift 9s linear infinite; }
+    .wave.slow { animation-duration: 15s; animation-direction: reverse; }
+    @keyframes drift { to { transform: translateX(-200px); } }
+    @media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
+  </style>
+  <!-- far and near mountains -->
+  <path fill="#c3cdf0" d="M0 190 L150 92 L250 150 L400 48 L560 160 L690 96 L820 170 L980 70 L1130 158 L1280 84 L1420 150 L1520 104 L1600 140 V300 H0Z"/>
+  <path fill="#fff" opacity=".75" d="M400 48 L446 81 L420 77 L402 92 L384 74 L360 76Z M980 70 L1022 96 L998 93 L982 108 L962 90 L942 93Z"/>
+  <path fill="#96a7e0" d="M0 214 C140 140 260 150 380 205 C480 130 620 128 760 204 C900 140 1040 146 1170 206 C1300 150 1450 138 1600 200 V300 H0Z"/>
+  <!-- lake -->
+  <rect y="206" width="1600" height="94" fill="#4a62bd"/>
+  <g class="wave" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".5">
+    <path d="M-40 232q25-9 50 0t50 0t50 0M360 244q25-9 50 0t50 0M760 230q25-9 50 0t50 0t50 0M1160 246q25-9 50 0t50 0M1560 232q25-9 50 0t50 0t50 0M1760 244q25-9 50 0t50 0"/>
+  </g>
+  <g class="wave slow" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".3">
+    <path d="M160 262q25-9 50 0t50 0M560 270q25-9 50 0t50 0t50 0M960 260q25-9 50 0t50 0M1360 272q25-9 50 0t50 0"/>
+  </g>
+  <!-- ground -->
+  <path fill="#16267a" d="M0 278 C300 258 520 290 800 280 C1100 268 1340 260 1600 276 V300 H0Z"/>
+</svg>

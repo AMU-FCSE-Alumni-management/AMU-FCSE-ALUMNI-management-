@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · AMU FCSE Alumni</title>
+  <link rel="icon" href="../images/amu-logo.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/forms.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-page="dashboard">
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <div class="topbar">
+        <button class="menu-btn" id="sideToggle" aria-label="Menu"></button>
+        <h1>Dashboard</h1>
+        <div class="user" id="userBox"></div>
+      </div>
+
+      <section class="card welcome">
+        <h2>Welcome back, <span id="welcomeName"></span></h2>
+        <p>A quick summary of alumni information and recent activity.</p>
+        <div class="hero-actions"><a class="btn btn-sm" href="profile.html">Edit profile</a><a class="btn btn-light btn-sm" href="directory.html">Directory</a><a class="btn btn-light btn-sm" href="announcements.html">Announcements</a></div>
+      </section>
+      <section class="card notice-card hidden" id="missingBox"></section>
+      <div class="kpis">
+        <div class="card kpi"><strong id="kpiProfile">0%</strong>Profile complete<div class="progress"><i id="profileBar"></i></div></div>
+        <div class="card kpi"><strong id="kpiEvents">0</strong>Upcoming events</div>
+        <div class="card kpi"><strong id="kpiNews">0</strong>Announcements</div>
+        <div class="card kpi"><strong id="kpiRsvp">0</strong>My event registrations</div>
+      </div>
+      <div class="dash-grid">
+        <section class="card"><h2>Alumni by graduation year</h2><div id="chart"></div></section>
+        <section class="card"><h2>Employment status of alumni</h2><div id="donut"></div></section>
+      </div>
+      <div class="dash-grid">
+        <section class="card"><h2>Upcoming events and my status</h2><ul class="list" id="myEvents"></ul></section>
+        <section class="card"><h2>Latest announcements</h2><ul class="list" id="latestNews"></ul></section>
+      </div>
+    </main>
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/alumni.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520">
+  <style>
+    .cap1 { animation: toss 4.5s ease-in-out infinite; }
+    .cap2 { animation: toss 5.5s ease-in-out -2s infinite; }
+    @keyframes toss { 50% { transform: translateY(-18px); } }
+    @media (prefers-reduced-motion: reduce) { .cap1, .cap2 { animation: none; } }
+  </style>
+
+  <!-- soft ground shadow -->
+  <ellipse cx="300" cy="500" rx="270" ry="13" fill="#0e1a58" opacity=".22"/>
+
+  <!-- caps in the air -->
+  <g class="cap1"><g transform="translate(92 74) rotate(-22)">
+    <path d="M-20 8 v18 q20 12 40 0 v-18z" fill="#0e1a58"/><path d="M-46 4 L0 -16 L46 4 L0 24Z" fill="#16267a"/>
+    <path d="M0 4 L34 14 v24" fill="none" stroke="#e9b949" stroke-width="4" stroke-linecap="round"/><circle cx="34" cy="42" r="6" fill="#e9b949"/>
+  </g></g>
+  <g class="cap2"><g transform="translate(505 52) rotate(18)">
+    <path d="M-16 6 v15 q16 10 32 0 v-15z" fill="#0e1a58"/><path d="M-37 3 L0 -13 L37 3 L0 19Z" fill="#16267a"/>
+    <path d="M0 3 L-27 11 v20" fill="none" stroke="#e9b949" stroke-width="3.5" stroke-linecap="round"/><circle cx="-27" cy="34" r="5" fill="#e9b949"/>
+  </g></g>
+
+  <!-- left graduate: throwing the cap -->
+  <g>
+    <path d="M121 428 v62 M165 428 v62" stroke="#22284a" stroke-width="22"/>
+    <path d="M106 492 h28 M154 492 h28" stroke="#11142b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M113 250 Q143 236 173 250 L201 436 Q143 452 85 436Z" fill="#22368f"/>
+    <path d="M115 262 Q76 222 92 160" fill="none" stroke="#22368f" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="93" cy="145" r="13" fill="#8a5636"/>
+    <path d="M171 262 Q205 300 200 352" fill="none" stroke="#22368f" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="200" cy="367" r="12" fill="#8a5636"/>
+    <path d="M122 249 L143 300 L164 249" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+    <rect x="132" y="220" width="22" height="30" rx="9" fill="#7d4c2f"/>
+    <circle cx="143" cy="197" r="37" fill="#8a5636"/>
+    <path d="M106 196 Q102 154 143 155 Q184 154 180 196 Q170 172 143 173 Q116 172 106 196Z" fill="#17120f"/>
+    <circle cx="130" cy="199" r="3.5" fill="#17120f"/><circle cx="156" cy="199" r="3.5" fill="#17120f"/>
+    <path d="M129 213 q14 13 28 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- right graduate: waving -->
+  <g>
+    <path d="M437 430 v60 M477 430 v60" stroke="#7d4c2f" stroke-width="17"/>
+    <path d="M424 492 h25 M466 492 h25" stroke="#11142b" stroke-width="13" stroke-linecap="round"/>
+    <path d="M428 258 Q457 244 486 258 L516 440 Q457 456 398 440Z" fill="#22368f"/>
+    <path d="M484 268 Q530 240 524 176" fill="none" stroke="#22368f" stroke-width="28" stroke-linecap="round"/>
+    <circle cx="524" cy="161" r="13" fill="#a86f49"/>
+    <path d="M430 270 Q400 306 408 356" fill="none" stroke="#22368f" stroke-width="28" stroke-linecap="round"/>
+    <circle cx="409" cy="371" r="12" fill="#a86f49"/>
+    <path d="M436 257 L457 306 L478 257" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M416 214 Q410 160 457 160 Q504 160 498 214 L506 262 Q478 272 476 240 H438 Q436 272 408 262Z" fill="#17120f"/>
+    <rect x="447" y="230" width="20" height="28" rx="8" fill="#99613f"/>
+    <circle cx="457" cy="209" r="34" fill="#a86f49"/>
+    <path d="M423 204 Q426 170 462 172 Q492 176 491 206 Q470 186 454 184 Q444 200 423 204Z" fill="#17120f"/>
+    <circle cx="445" cy="211" r="3.3" fill="#17120f"/><circle cx="470" cy="211" r="3.3" fill="#17120f"/>
+    <path d="M445 224 q12 12 25 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M430 168 v18 q27 -10 54 0 v-18z" fill="#0e1a58"/><path d="M399 162 L457 138 L515 162 L457 182Z" fill="#16267a"/>
+    <path d="M457 160 L497 170 v30" fill="none" stroke="#e9b949" stroke-width="4" stroke-linecap="round"/><circle cx="497" cy="204" r="6" fill="#e9b949"/>
+  </g>
+
+  <!-- middle graduate: holding the diploma -->
+  <g>
+    <path d="M278 432 v60 M326 432 v60" stroke="#8a5636" stroke-width="19"/>
+    <path d="M263 495 h29 M312 495 h29" stroke="#11142b" stroke-width="15" stroke-linecap="round"/>
+    <path d="M264 232 Q302 214 340 232 L378 448 Q302 468 226 448Z" fill="#16267a"/>
+    <path d="M272 236 L302 318 L332 236" fill="none" stroke="#e9b949" stroke-width="15" stroke-linejoin="round"/>
+    <path d="M232 176 Q228 108 302 108 Q376 108 372 176 Q392 232 356 252 Q340 232 342 200 H262 Q264 232 248 252 Q212 232 232 176Z" fill="#17120f"/>
+    <rect x="290" y="196" width="24" height="36" rx="10" fill="#99613f"/>
+    <circle cx="302" cy="167" r="43" fill="#a86f49"/>
+    <path d="M259 164 Q260 122 302 122 Q344 122 345 164 Q322 138 302 140 Q286 164 259 164Z" fill="#17120f"/>
+    <path d="M278 168 q8 -8 16 0 M311 168 q8 -8 16 0" fill="none" stroke="#17120f" stroke-width="4" stroke-linecap="round"/>
+    <path d="M283 184 Q302 210 321 184Z" fill="#fff"/>
+    <path d="M270 112 v20 q32 -13 64 0 v-20z" fill="#0e1a58"/><path d="M232 104 L302 74 L372 104 L302 130Z" fill="#22368f"/>
+    <path d="M302 103 L250 118 v38" fill="none" stroke="#e9b949" stroke-width="5" stroke-linecap="round"/><circle cx="250" cy="162" r="7.5" fill="#e9b949"/>
+    <path d="M266 248 Q226 310 278 340 M338 248 Q378 310 326 340" fill="none" stroke="#2c43a6" stroke-width="30" stroke-linecap="round"/>
+    <g transform="translate(302 338) rotate(-9)"><rect x="-52" y="-14" width="104" height="28" rx="14" fill="#fff"/><rect x="-9" y="-16" width="18" height="32" fill="#e9b949"/></g>
+    <circle cx="271" cy="344" r="13" fill="#a86f49"/><circle cx="333" cy="334" r="13" fill="#a86f49"/>
+  </g>
+</svg>

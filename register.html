@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register · AMU FCSE Alumni</title>
+  <link rel="icon" href="images/amu-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+  <div class="auth-page">
+    <aside class="auth-side">
+      <a class="brand" href="index.html"><img src="images/amu-logo.png" alt="Arba Minch University logo"><span>AMU FCSE Alumni<small>Arba Minch University</small></span></a>
+      <div><h2>Alumni registration</h2><p>New accounts are reviewed by the administrator before you can sign in.</p></div>
+      <div class="scene" aria-hidden="true">
+        <i class="sun"></i>
+        <img class="land" src="images/landscape.svg" alt="">
+        <img class="grads" src="images/graduates.svg" alt="">
+      </div>
+    </aside>
+
+    <main class="auth-main">
+      <div class="auth-box">
+        <a href="index.html">← Back to home</a>
+        <h1>Create an alumni account</h1>
+        <p class="muted">All fields are required.</p>
+
+        <form id="registerForm" novalidate>
+          <div class="form-grid">
+            <div class="full"><label for="name">Full name</label><input id="name" required></div>
+            <div><label for="studentId">Student ID</label><input id="studentId" required></div>
+            <div><label for="email">Email address</label><input type="email" id="email" required></div>
+            <div><label for="phone">Phone number</label><input type="tel" id="phone" required placeholder="09xx xxx xxx"><small class="hint">Example: 0912 345 678 or +251 912 345 678</small></div>
+            <div><label for="year">Graduation year</label><input type="number" id="year" required min="1990" max="2030"></div>
+            <div class="full">
+              <label for="department">Department / Program</label>
+              <select id="department" required><option value="">Choose department</option></select>
+              <small class="hint">Choose the program you graduated from.</small>
+            </div>
+            <div>
+              <label for="password">Password (8+ characters)</label>
+              <div class="password-box">
+                <input type="password" id="password" required minlength="8" autocomplete="new-password">
+                <button type="button" data-toggle="password">Show</button>
+              </div>
+              <div class="strength" id="strength" data-score="0"><i></i><i></i><i></i><i></i></div>
+              <small class="hint" id="strengthText">Use 8+ characters with letters, numbers and a symbol.</small>
+            </div>
+            <div><label for="confirm">Confirm password</label><input type="password" id="confirm" required autocomplete="new-password"><small class="error-text" id="matchText" role="alert"></small></div>
+          </div>
+          <p class="notice"><b>Privacy notice.</b> Your details are used by the faculty to verify that you are a graduate and to manage alumni activities. Other alumni cannot see your email or phone unless you allow it in your profile.</p>
+          <p class="error-text" id="registerError" role="alert"></p>
+          <button class="btn" type="submit" style="width:100%">Create account</button>
+          <p style="margin-top:12px">Already registered? <a href="login.html">Login</a></p>
+        </form>
+
+        <div id="pendingMessage" class="card hidden" style="margin-top:20px">
+          <span class="badge orange">Pending review</span>
+          <h3>Registration received</h3>
+          <p class="muted">The administrator will review your account. You can sign in after it is approved.</p>
+          <div class="form-actions"><a class="btn" href="login.html">Go to login</a></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

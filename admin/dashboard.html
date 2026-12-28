@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · AMU FCSE Alumni</title>
+  <link rel="icon" href="../images/amu-logo.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/forms.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-page="dashboard">
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <div class="topbar">
+        <button class="menu-btn" id="sideToggle" aria-label="Menu"></button>
+        <h1>Dashboard</h1>
+        <div class="user" id="userBox"></div>
+      </div>
+
+      <section class="card welcome">
+        <h2>Welcome, <span id="welcomeName"></span></h2>
+        <p><span class="role" id="roleLabel"></span> A quick summary of alumni information and recent activity.</p>
+        <div class="hero-actions"><a class="btn btn-sm" href="alumni.html">View records</a><a class="btn btn-light btn-sm" href="reports.html">Open reports</a></div>
+      </section>
+      <a class="card notice-card admin-only hidden" id="pendingAlert" href="approvals.html"></a>
+      <div class="kpis">
+        <a class="card kpi" href="alumni.html"><strong id="kpiTotal">0</strong>Approved alumni</a>
+        <a class="card kpi admin-only" href="approvals.html"><strong id="kpiPending">0</strong>Pending registrations</a>
+        <a class="card kpi" href="alumni.html?status=working"><strong id="kpiEmployed">0</strong>Employed (incl. self-employed)</a>
+        <a class="card kpi" href="alumni.html?status=Unemployed"><strong id="kpiUnemployed">0</strong>Unemployed</a>
+      </div>
+      <div class="dash-grid">
+        <section class="card"><h2>Alumni by graduation year</h2><div id="chart"></div></section>
+        <section class="card"><h2>Employment status</h2><div id="donut"></div></section>
+      </div>
+      <div class="dash-grid">
+        <section class="card"><h2>Alumni by department</h2><div id="departments"></div></section>
+        <section class="card"><h2>Latest announcements</h2><ul class="list" id="latestNews"></ul></section>
+      </div>
+      <section class="card admin-only"><h2>Recent activity</h2><ul class="list" id="recent"></ul></section>
+    </main>
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
