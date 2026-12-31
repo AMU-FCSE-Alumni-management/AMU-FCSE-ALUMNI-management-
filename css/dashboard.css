@@ -207,3 +207,9 @@ dialog { max-height: 90vh; overflow-y: auto; }
   .toolbar .inline { grid-column: 1 / -1; min-width: 0; }
   .toolbar .inline input { flex: 1; min-width: 0; }
 }
+
+/* Features planned for later */
+.coming-soon { margin-top: 18px; border-style: dashed; }
+.coming-soon h2 { font-size: 1.2rem; margin: 10px 0 4px; }
+.coming-soon ul { margin: 10px 0 0 18px; }
+.coming-soon li { margin-bottom: 6px; }
