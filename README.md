@@ -51,6 +51,14 @@ Replace the sample faculty email and phone in the footer of `index.html` with th
 - Names and figures are sample data.
 - Fonts load from Google Fonts; without internet the computer's own fonts are used.
 
+## Future features (coming soon)
+
+Not built yet. They need a backend and are planned for the advanced version.
+
+- SMS alerts when a new event is posted
+- Email reminders before an event
+- Email notice when an account is approved
+
 ## Photo credits (Wikimedia Commons, cropped on screen)
 
 | File | Author | License |
